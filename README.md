@@ -4,16 +4,41 @@ The Meta Little Lemon API is a comprehensive RESTful API backend built using Dja
 
 ## How to run (Using Pipenv)
 
-Run:
-```bash
-pipenv install django
-pipenv shell
-pipenv install djangorestframework
-pipenv install djoser
-python manage.py makemigrations
-python manage.py migrate
-python manage.py runserver
-```
+Make sure you have Pipenv installed in your local machine environment. Then Open any IDE or local machine terminal.
+
+1. Install dependencies and activate shell:
+
+   ```bash
+   pipenv install django
+   ```
+
+   ```bash
+   pipenv shell
+   ```
+
+   ```bash
+   pipenv install djangorestframework
+   ```
+
+   ```bash
+   pipenv install djoser
+   ```
+
+2. Run migrations:
+
+   ```bash
+   python manage.py makemigrations
+   ```
+
+   ```bash
+   python manage.py migrate
+   ```
+
+3. Start the dev server:
+
+   ```bash
+   python manage.py runserver
+   ```
 
 **Admin:**
 - **username:** john
